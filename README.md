@@ -110,9 +110,11 @@ The PPO configuration used for HalfCheetah was also applied to Walker2d. The lat
 
 This was a graduate course project focused on implementation, experimentation, and debugging. The results are specific to the reported training and validation configurations. The report does not provide multi-seed uncertainty estimates, a controlled equal-budget comparison of all algorithms, or complete reproducibility settings for every experiment. No state-of-the-art or universal algorithm superiority claim is made.
 
-## Project report
+## Project Report
 
-The original report documents the experimental methodology, learning curves, validation screenshots, training configurations, and observations. A downloadable copy can be added to this repository after it has been uploaded.
+The full technical report includes experimental methodology, training reward curves, validation results, hyperparameter configurations, and technical analysis across all five environments.
+
+[**View Full Technical Report (PDF)**](Deep_Reinforcement_Learning_Report.pdf)
 
 ## Author
 
