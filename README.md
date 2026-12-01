@@ -12,9 +12,24 @@ This project explores how reinforcement learning algorithms behave under differe
 
 The experiments cover three Atari games and two MuJoCo locomotion tasks. Beyond achieving task-specific performance targets, the project investigates training instability in Riverraid and a preprocessing mismatch that initially prevented successful Breakout evaluation.
 
-## Demonstrations
+## Agent Demonstrations
 
-Recorded validation runs are planned for this section. Video links will be added after the original recordings are uploaded.
+Representative screenshots from the reinforcement learning experiments across Atari and MuJoCo environments.
+
+| Freeway — DQN | Riverraid — PPO |
+|:---:|:---:|
+| <img src="assets/freeway.png" width="300"> | <img src="assets/riverraid.png" width="300"> |
+| **Reported score: 22.0** | **Reported score: 4,780** |
+| Traffic navigation and lane crossing | Navigation, obstacle avoidance, and resource management |
+
+| Breakout — PPO | Walker2d — PPO |
+|:---:|:---:|
+| <img src="assets/breakout.png" width="300"> | <img src="assets/walker2d.png" width="300"> |
+| **Reported score: ~45.0** | **Reported score: 3,594.46** |
+| Visual control and delayed rewards | Bipedal locomotion and balance |
+
+*Scores are reported experimental results from the project report.*
+
 
 ## Experimental results
 
