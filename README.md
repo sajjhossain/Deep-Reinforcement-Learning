@@ -30,6 +30,23 @@ Representative screenshots from the reinforcement learning experiments across At
 
 *Scores are reported experimental results from the project report.*
 
+### Trained Agent Video Demonstrations
+
+The following recordings demonstrate trained PPO agents
+in two distinct reinforcement learning environments.
+
+#### Breakout — Discrete Visual Control
+
+PPO agent demonstrating paddle control and brick clearing.
+
+https://github.com/user-attachments/assets/6fa2fb2f-4806-43c8-bdbe-4a3f11f4c319
+
+#### Walker2d — Continuous Locomotion
+
+PPO agent demonstrating bipedal locomotion, balance,
+and forward movement.
+
+https://github.com/user-attachments/assets/9ced4c1b-934f-4a27-a44e-1f1eed86fc7f
 
 ## Experimental results
 
